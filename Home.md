@@ -5,7 +5,7 @@ Welcome to the GAMMA_Planeacion wiki!
 3. Plataforma web
 4. Ayuda
 
-##CONTENIDOS
+##CONTENIDOS##
 
 ++1. GESTIÓN DEL PROYECTO++
 
