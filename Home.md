@@ -20,7 +20,7 @@ B-->C(Evaluación/Control)
 C-->D(Cierre)
 ```
 
-El proceso de ++planeación del proyecto++ tiene por objetivo:
+El proceso de **planeación del proyecto** tiene por objetivo:
 ```
 - Determinar el alcance en la gestión del proyecto y actividades técnicas, 
 - Identificar las salidas y tareas del proyecto,
