@@ -5,9 +5,11 @@ Welcome to the GAMMA_Planeacion wiki!
 3. Plataforma web
 4. Ayuda
 
-##CONTENIDOS##
+***
 
-++1. GESTIÓN DEL PROYECTO++
+**CONTENIDOS**
+
+1. GESTIÓN DEL PROYECTO
 
 Se consideran cuatro procesos:
 
