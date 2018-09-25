@@ -1,4 +1,4 @@
-Welcome to the GAMMA_Planeacion wiki!
+# Welcome to the GAMMA_Planeacion wiki!
 
 1. Gestión del proyecto (ISO/IEC 29110)
 2. Recursos del proyecto (GitHub)
